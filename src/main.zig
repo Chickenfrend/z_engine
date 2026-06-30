@@ -30,7 +30,7 @@ const RectParams = @import("./rendering/DrawParams.zig").RectParams;
 // Probably we could split these aparts and have modules dedicated to shaders, a module for shapes, and so on.
 
 pub fn main() !void {
-    var window = try Window.init(800, 600, "Z Engine", .opengl);
+    var window = try Window.init(1600, 1200, "Z Engine", .opengl);
     defer window.deinit();
 
     // Setup allocators
